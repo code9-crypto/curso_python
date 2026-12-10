@@ -36,6 +36,8 @@ def mover(direcao: Direcoes):
     if not isinstance(direcao, Direcoes):
         raise ValueError('Direção não encontrada')
 
+    #direcao.name é o nome da chave
+    #direcao.value é o valor da chave
     print(f'Movendo para {direcao.name} ({direcao.value})')
 
 
