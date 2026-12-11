@@ -1,0 +1,38 @@
+Aqui está o resumo do material sobre Tipagem em Python, estruturado de forma clara, direta e acessível para qualquer pessoa entender:
+
+---
+
+# Introdução à Tipagem no Python (Type Hints)
+
+### O que são Type Hints?
+Em tradução literal, **Type Hints** significa "dicas de tipos". Elas servem para adicionar informações sobre os tipos de dados (números, textos, etc.) diretamente no código Python. 
+
+A principal característica delas é que **o interpretador do Python apenas ignora essas dicas**. Ou seja, colocar ou não tipagem no código **não altera em nada a velocidade ou o comportamento** do programa quando ele estiver rodando em produção.
+
+### Para que serve a tipagem, então?
+Apesar de o Python ser uma linguagem dinamicamente tipada (onde as variáveis podem mudar de tipo facilmente), o uso de dicas de tipos traz grandes vantagens:
+
+1. **Evita bugs:** Ferramentas externas chamadas **Type Checkers** (verificadores de tipos) analisam o código antes mesmo de ele ser executado, encontrando erros de digitação e incompatibilidades na hora.
+2. **Melhora o editor de código:** O recurso de auto-completar (*autocomplete*) fica muito mais inteligente, mostrando apenas as opções válidas para aquele tipo de dado.
+3. **Facilita a leitura:** O código funciona como se estivesse documentado automaticamente, ajudando você e outros programadores a entenderem o caminho que os dados fazem.
+4. **Boa prática:** É altamente recomendado o uso de tipagem em projetos grandes ou em bibliotecas (libs) que serão usadas por outras pessoas.
+
+---
+
+### Glossário dos Termos de Tipagem
+Como existem vários nomes para falar sobre o mesmo assunto no Python, vale a pena conhecer os principais termos:
+
+* **Type Hint:** É o termo geral para se referir à tipagem no Python.
+* **Type Hinting:** É a ação de começar a tipar o seu código.
+* **Annotation:** É o sistema embutido no Python que permite escrever essas dicas diretamente no código.
+* **Type Annotation:** É o tipo específico de tipagem moderna do Python que utiliza o sistema de *annotations*.
+
+---
+
+### Ferramentas de Verificação (Type Checkers)
+Como o interpretador do Python não verifica os tipos por conta própria, usamos programas externos chamados **Type Checkers**. Os mais populares são:
+
+* **PyRight** (criado pela Microsoft)
+* **MyPy**
+
+Essas ferramentas podem ser rodadas direto pelo terminal de comando ou configuradas no seu editor de código (como VS Code, NeoVim, PyCharm, etc.). Quando configuradas no editor, elas avisam na mesma hora se você tentar colocar um texto (*string*) em uma variável que foi definida para receber apenas números inteiros (*int*), por exemplo.
