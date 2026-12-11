@@ -64,6 +64,7 @@ if __name__ == '__main__':
     banco.clientes.extend([c1, c2])
     banco.contas.extend([cc1, cp1])
     banco.agencias.extend([111, 222])
+    print(banco)
 
     if banco.autenticar(c1, cc1):
         cc1.depositar(10)
