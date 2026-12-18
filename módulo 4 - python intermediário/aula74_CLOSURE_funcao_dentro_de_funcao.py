@@ -15,3 +15,13 @@ falar_boa_noite = criar_saudacao('Boa noite')
 for nome in ['Maria', 'Joana', 'Luiz']:
     print(falar_bom_dia(nome)) #para atrelar o valor à segunda função é chamando a função por meio da variável
     print(falar_boa_noite(nome))
+
+def cria_saudacao(saudacao):
+    def sauda(nome: str):
+        return f"{saudacao} {nome}, estou aqui estudando"
+    return sauda
+
+
+bom_dia = cria_saudacao("bom dia")
+print(bom_dia("Professor Luiz"))
+ 
